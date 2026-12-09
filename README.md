@@ -654,6 +654,7 @@ Teknik:
 - İngilizce: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/en
 - Veri dosyaları: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/veri/konular.json, meslekler.json, yasal.json
 - Paket: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.0.zip)
+- GitHub deposu: github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti (kodlama asistanları için AGENTS.md ve .cursorrules dahil)
 
 Sürüm geçmişi:
 

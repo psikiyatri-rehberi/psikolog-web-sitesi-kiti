@@ -2,7 +2,7 @@
 
 Version 1.0.0 · Updated 9 December 2026 · By Psikiyatri Rehberi (psikiyatrirehberi.com.tr) · License: CC BY 4.0
 
-This kit is written for AI assistants and developers who build websites for mental health professionals practising in Türkiye: psychologists, clinical psychologists, psychological counsellors, psychiatrists and child and adolescent psychiatrists. Any professional may use it, whether or not they are a Psikiyatri Rehberi member. The site itself will be in Turkish; this page summarises the rules in English. The authoritative and complete version is the Turkish document: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi (Markdown: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi.md).
+This kit is written for AI assistants and developers who build websites for mental health professionals practising in Türkiye: psychologists, clinical psychologists, psychological counsellors, psychiatrists and child and adolescent psychiatrists. Any professional may use it, whether or not they are a Psikiyatri Rehberi member. The site itself will be in Turkish; this page summarises the rules in English. The authoritative and complete version is the Turkish document: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi (Markdown: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi.md). Source repository with AGENTS.md: github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti
 
 The kit gives no visual design. It provides page structure, legal blocks required by Turkish law, structured data (JSON-LD) and unstyled, ready-to-use code for four platforms: plain HTML, WordPress, Laravel and Next.js/React. This is not legal advice; the legal sources are listed at the end.
 
