@@ -1,0 +1,73 @@
+{
+  "aciklama": "Yasal blok şablonları. {anahtar} yer tutucuları çekirdekte HTML'e kaçışlanarak doldurulur; kosul alanı olan satır yalnız koşul doğruysa eklenir ('!' tersini ifade eder). Metinler hukuki danışmanlık değildir; uzman kendi durumuna göre gözden geçirir.",
+  "kaynaklar": {
+    "altbilgi": "Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik (RG 12.11.2025, 33075) md. 5/1-ı",
+    "kvkk": "6698 sayılı KVKK md. 5, 6, 9, 10, 11, 13; Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ ve Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ (RG 10.03.2018, 30356)",
+    "cerez": "KVKK Çerez Uygulamaları Hakkında Rehber (Kişisel Verileri Koruma Kurumu)",
+    "online": "Uzaktan Sağlık Hizmetlerinin Sunumu Hakkında Yönetmelik (RG 10.02.2022, 31746) ile birlikte değerlendirilir"
+  },
+  "sablonlar": {
+    "altbilgi": [
+      {"html": "<p>Bu sitedeki bilgiler genel bilgilendirme amaçlıdır; bir uzmanla yapılacak görüşmenin, tanı ve tedavinin yerini tutmaz.</p>"},
+      {"html": "<p>Kendinize ya da bir başkasına zarar verme düşünceniz varsa ya da acil bir durumdaysanız hemen <a href=\"tel:112\">112</a>'yi arayın.</p>"},
+      {"html": "<p>Son güncelleme: <time datetime=\"{son_guncelleme}\">{son_guncelleme_yazi}</time> · Site editörü: {editor_ad}, <a href=\"mailto:{editor_eposta}\">{editor_eposta}</a></p>"},
+      {"html": "<p><a href=\"{kvkk_url}\">KVKK Aydınlatma Metni</a> · <a href=\"{cerez_url}\">Çerez Politikası</a></p>"},
+      {"html": "<p>Bu sitenin yapısı ve yapılandırılmış verisi <a href=\"{kit_url}\" rel=\"nofollow\">Psikiyatri Rehberi</a> web sitesi kitiyle hazırlanmıştır (CC BY 4.0).</p>"}
+    ],
+    "form_notu": [
+      {"html": "<p>Lütfen mesajınıza sağlık durumunuzla ilgili ayrıntı yazmayın. Gönderdiğiniz bilgiler <a href=\"{kvkk_url}\">KVKK Aydınlatma Metni</a>'nde anlatıldığı biçimde işlenir.</p>"}
+    ],
+    "kvkk": [
+      {"html": "<p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca, {site_adi} internet sitesini ziyaret eden ve bizimle iletişime geçen kişileri bilgilendirmek için hazırlanmıştır.</p>"},
+      {"html": "<h2>Veri sorumlusu</h2>"},
+      {"kosul": "adres", "html": "<p>Veri sorumlusu: {veri_sorumlusu}. Adres: {adres_tam}. E-posta: <a href=\"mailto:{eposta}\">{eposta}</a>.</p>"},
+      {"kosul": "!adres", "html": "<p>Veri sorumlusu: {veri_sorumlusu}. E-posta: <a href=\"mailto:{eposta}\">{eposta}</a>.</p>"},
+      {"html": "<h2>İşlenen kişisel veriler</h2>"},
+      {"html": "<ul>"},
+      {"html": "<li>İletişim ve randevu talebi: ad soyad, telefon numarası, e-posta adresi ve mesajınızda yazdıklarınız.</li>"},
+      {"html": "<li>Site güvenliği: IP adresi, tarayıcı bilgisi ve ziyaret zamanı gibi sunucu kayıtları.</li>"},
+      {"kosul": "analitik", "html": "<li>Onay vermeniz hâlinde: ziyaret istatistikleri için analitik çerez verileri.</li>"},
+      {"html": "</ul>"},
+      {"html": "<p>İletişim formunda sağlık durumunuzla ilgili ayrıntı istemiyoruz; lütfen bu tür bilgileri forma yazmayın.</p>"},
+      {"html": "<h2>İşleme amaçları ve hukuki sebepler</h2>"},
+      {"html": "<ul>"},
+      {"html": "<li>Randevu ve iletişim taleplerinizi yanıtlamak: KVKK md. 5/2-c (bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması).</li>"},
+      {"html": "<li>Yasal yükümlülükleri yerine getirmek (örneğin vergi ve fatura kayıtları): KVKK md. 5/2-ç.</li>"},
+      {"html": "<li>Sitenin güvenliğini sağlamak ve kötüye kullanımı önlemek: KVKK md. 5/2-f (meşru menfaat).</li>"},
+      {"kosul": "analitik", "html": "<li>Ziyaret istatistikleri: açık rızanız (KVKK md. 5/1); rızanızı çerez tercihlerinden her zaman geri alabilirsiniz.</li>"},
+      {"html": "</ul>"},
+      {"kosul": "saglik_meslegi", "html": "<p>Görüşme sürecinde edinilen sağlık verileri; sır saklama yükümlülüğü altında, tanı, tedavi ve bakım hizmetlerinin yürütülmesi amacıyla KVKK md. 6/3-e uyarınca ve Kişisel Verileri Koruma Kurulu'nun belirlediği yeterli önlemler alınarak işlenir. Bu veriler internet sitesi üzerinden toplanmaz.</p>"},
+      {"kosul": "!saglik_meslegi", "html": "<p>Görüşme sürecinde paylaştığınız sağlıkla ilgili bilgiler yalnız açık rızanıza dayanarak (KVKK md. 6/3-a) ve gizlilik içinde işlenir. Bu bilgiler internet sitesi üzerinden toplanmaz.</p>"},
+      {"html": "<h2>Toplama yöntemi</h2>"},
+      {"html": "<p>Kişisel verileriniz internet sitesindeki iletişim formu, e-posta ve telefon aracılığıyla elektronik ortamda, kısmen otomatik yollarla toplanır.</p>"},
+      {"html": "<h2>Aktarım</h2>"},
+      {"kosul": "barindirma", "html": "<p>Kişisel verileriniz yalnız yukarıdaki amaçlar için ve gerektiği ölçüde; hukuki yükümlülük gereği yetkili kamu kurum ve kuruluşlarına, mali müşavire ve sitenin barındırma hizmetini veren firmaya ({barindirma_firma}) aktarılabilir.</p>"},
+      {"kosul": "!barindirma", "html": "<p>Kişisel verileriniz yalnız yukarıdaki amaçlar için ve gerektiği ölçüde; hukuki yükümlülük gereği yetkili kamu kurum ve kuruluşlarına, mali müşavire ve sitenin barındırma hizmetini veren firmaya aktarılabilir.</p>"},
+      {"kosul": "yurt_disi", "html": "<p>Sitenin sunucuları {barindirma_ulke} ülkesinde bulunduğundan bu aktarım yurt dışına aktarım niteliğindedir ve KVKK md. 9'daki şartlara uygun olarak yapılır.</p>"},
+      {"html": "<h2>Haklarınız</h2>"},
+      {"html": "<p>KVKK md. 11 uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, KVKK md. 7'deki şartlar çerçevesinde silinmesini veya yok edilmesini isteme, bu işlemlerin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.</p>"},
+      {"html": "<h2>Başvuru</h2>"},
+      {"kosul": "adres", "html": "<p>Taleplerinizi Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak yazılı şekilde {adres_tam} adresine ya da daha önce bize bildirdiğiniz ve kayıtlarımızda bulunan e-posta adresinizden {eposta} adresine iletebilirsiniz.</p>"},
+      {"kosul": "!adres", "html": "<p>Taleplerinizi Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak, daha önce bize bildirdiğiniz ve kayıtlarımızda bulunan e-posta adresinizden {eposta} adresine iletebilirsiniz.</p>"},
+      {"html": "<p>Talebiniz en geç otuz gün içinde ücretsiz olarak sonuçlandırılır; işlemin ayrıca bir maliyet gerektirmesi hâlinde Kişisel Verileri Koruma Kurulu'nca belirlenen tarifedeki ücret alınabilir (KVKK md. 13).</p>"},
+      {"html": "<p>Bu metin en son {son_guncelleme_yazi} tarihinde güncellenmiştir.</p>"}
+    ],
+    "cerez": [
+      {"kosul": "!analitik", "html": "<p>{site_adi} yalnız sitenin çalışması için gerekli olan zorunlu çerezleri kullanır. Reklam, hedefleme ya da ziyaretçi izleme çerezi kullanılmaz.</p>"},
+      {"kosul": "!analitik", "html": "<p>Zorunlu çerezler oturumun ve güvenliğin sağlanması gibi teknik amaçlarla kullanılır ve bunlar için açık rıza aranmaz. Çerezleri tarayıcınızın ayarlarından istediğiniz zaman silebilirsiniz.</p>"},
+      {"kosul": "analitik", "html": "<p>{site_adi}, sitenin çalışması için gerekli zorunlu çerezlerin yanında, yalnız onay vermeniz hâlinde ziyaret istatistikleri için analitik çerezler kullanır. Reklam ve hedefleme çerezi kullanılmaz.</p>"},
+      {"kosul": "analitik", "html": "<p>Analitik çerezler siz onay verene kadar çalışmaz. Çerez panelinde \"Kabul et\" ve \"Reddet\" seçenekleri eşit biçimde sunulur; onayınızı sayfanın altındaki çerez tercihleri bağlantısından istediğiniz zaman geri alabilirsiniz. Reddetmeniz sitenin kullanımını etkilemez.</p>"},
+      {"kosul": "cerez_listesi", "html": "<table>\n<thead><tr><th>Çerez</th><th>Sağlayıcı</th><th>Amaç</th><th>Süre</th></tr></thead>\n<tbody>\n{cerez_satirlari}\n</tbody>\n</table>"},
+      {"html": "<p>Çerezler aracılığıyla işlenen kişisel veriler hakkında ayrıntılı bilgi <a href=\"{kvkk_url}\">KVKK Aydınlatma Metni</a>'nde yer alır. Bu metin en son {son_guncelleme_yazi} tarihinde güncellenmiştir.</p>"}
+    ],
+    "online": [
+      {"html": "<ul>"},
+      {"html": "<li>Online görüşmeler {online_platform} üzerinden görüntülü olarak yapılır; görüşme bağlantısı randevu kesinleştikten sonra size iletilir.</li>"},
+      {"html": "<li>Görüşmeler kaydedilmez.</li>"},
+      {"html": "<li>Görüşme sırasında bulunduğunuz ortamın sessiz ve size ait olması gizliliğiniz için önemlidir.</li>"},
+      {"html": "<li>Online görüşme acil durumlar için uygun değildir. Kendinize ya da bir başkasına zarar verme düşünceniz varsa hemen <a href=\"tel:112\">112</a>'yi arayın.</li>"},
+      {"kosul": "adres", "html": "<li>Online görüşmenin uygun olmadığı durumlarda yüz yüze görüşme seçeneği konuşulur.</li>"},
+      {"html": "</ul>"}
+    ]
+  }
+}

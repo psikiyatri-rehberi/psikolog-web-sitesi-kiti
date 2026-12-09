@@ -1,0 +1,111 @@
+{
+  "site": {
+    "url": "https://www.denizornek.example",
+    "ad": "Uzm. Kl. Psk. Deniz Örnek",
+    "dil": "tr-TR"
+  },
+  "kisi": {
+    "ad_soyad": "Deniz Örnek",
+    "unvan": "Uzm. Kl. Psk.",
+    "meslek": "klinik_psikolog",
+    "aciklama": "Ankara Çankaya'da yetişkinlerle yüz yüze ve online çalışan klinik psikolog.",
+    "foto": "/gorseller/deniz-ornek.jpg",
+    "diller": [
+      "tr",
+      "en"
+    ],
+    "egitim": [
+      {
+        "derece": "lisans",
+        "bolum": "Psikoloji",
+        "kurum": "Örnek Üniversitesi",
+        "yil": 2014
+      },
+      {
+        "derece": "yuksek_lisans",
+        "bolum": "Klinik Psikoloji",
+        "kurum": "Örnek Üniversitesi",
+        "yil": 2017
+      }
+    ],
+    "sertifikalar": [
+      {
+        "ad": "EMDR I. ve II. Düzey Eğitimi",
+        "veren": "Örnek EMDR Derneği",
+        "yil": 2019
+      }
+    ],
+    "uyelikler": [
+      {
+        "ad": "Örnek Psikologlar Derneği",
+        "url": "https://dernek.example"
+      }
+    ],
+    "profiller": [
+      "https://profil.example/deniz-ornek"
+    ],
+    "psikiyatri_rehberi": {
+      "profil": "https://psikiyatrirehberi.com.tr/ankara/cankaya/klinik-psikolog/deniz-ornek",
+      "dogrulanmis": true
+    }
+  },
+  "hizmet": {
+    "telefon": "0532 000 00 00",
+    "eposta": "iletisim@denizornek.example",
+    "adres": {
+      "sokak": "Örnek Cad. No: 1 D: 2",
+      "ilce": "Çankaya",
+      "il": "Ankara",
+      "posta_kodu": "06690"
+    },
+    "konum": {
+      "enlem": 39.90777,
+      "boylam": 32.86203
+    },
+    "yuz_yuze": true,
+    "online": true,
+    "yas_gruplari": [
+      "yetiskin"
+    ],
+    "calisma_alanlari": [
+      "depresyon",
+      "panik-bozukluk",
+      "tssb",
+      "yas",
+      "Kariyer kararsızlığı"
+    ],
+    "yontemler": [
+      "bdt",
+      "emdr"
+    ],
+    "saatler": [
+      {
+        "gunler": [
+          "pzt",
+          "sal",
+          "car",
+          "per",
+          "cum"
+        ],
+        "acilis": "09:00",
+        "kapanis": "18:00"
+      }
+    ],
+    "randevu_url": "/iletisim",
+    "isletme_profilleri": [
+      "https://maps.google.com/?cid=0000000000000000000"
+    ],
+    "online_platform": "Örnek Görüntülü Görüşme"
+  },
+  "yasal": {
+    "editor_ad": "Deniz Örnek",
+    "editor_eposta": "iletisim@denizornek.example",
+    "son_guncelleme": "2026-12-09",
+    "barindirma": {
+      "firma": "Örnek Barındırma A.Ş.",
+      "ulke": "Türkiye"
+    },
+    "analitik": false,
+    "cerezler": []
+  }
+}

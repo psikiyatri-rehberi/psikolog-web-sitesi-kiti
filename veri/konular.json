@@ -1,0 +1,699 @@
+{
+ "aciklama": "Uzmanın çalışma alanları ve yöntemleri. Her konu Wikidata kimliğiyle; tanılarda ICD-10 kodu yalnız doğrulanmışsa. grup: alan (meslek alanı, otomatik eklenir), durum, konu, yontem, degerlendirme.",
+ "dogrulama": "2026-12-09",
+ "konular": [
+  {
+   "kod": "psikoloji",
+   "grup": "alan",
+   "ad": "Psikoloji",
+   "en": "Psychology",
+   "tip": "Thing",
+   "wikidata": "Q9418",
+   "icd10": null
+  },
+  {
+   "kod": "klinik-psikoloji",
+   "grup": "alan",
+   "ad": "Klinik psikoloji",
+   "en": "Clinical psychology",
+   "tip": "Thing",
+   "wikidata": "Q199906",
+   "icd10": null
+  },
+  {
+   "kod": "psikolojik-danismanlik",
+   "grup": "alan",
+   "ad": "Psikolojik danışmanlık",
+   "en": "Counseling psychology",
+   "tip": "Thing",
+   "wikidata": "Q12166572",
+   "icd10": null
+  },
+  {
+   "kod": "psikiyatri",
+   "grup": "alan",
+   "ad": "Psikiyatri",
+   "en": "Psychiatry",
+   "tip": "Thing",
+   "wikidata": "Q7867",
+   "icd10": null
+  },
+  {
+   "kod": "cocuk-ergen-psikiyatrisi",
+   "grup": "alan",
+   "ad": "Çocuk ve ergen psikiyatrisi",
+   "en": "Child and adolescent psychiatry",
+   "tip": "Thing",
+   "wikidata": "Q1741745",
+   "icd10": null
+  },
+  {
+   "kod": "depresyon",
+   "grup": "durum",
+   "ad": "Depresyon",
+   "en": "Major depressive disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q42844",
+   "icd10": null
+  },
+  {
+   "kod": "anksiyete-bozukluklari",
+   "grup": "durum",
+   "ad": "Anksiyete bozuklukları",
+   "en": "Anxiety disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q544006",
+   "icd10": null
+  },
+  {
+   "kod": "yaygin-anksiyete",
+   "grup": "durum",
+   "ad": "Yaygın anksiyete bozukluğu",
+   "en": "Generalized anxiety disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q845224",
+   "icd10": null
+  },
+  {
+   "kod": "panik-bozukluk",
+   "grup": "durum",
+   "ad": "Panik bozukluk",
+   "en": "Panic disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q741713",
+   "icd10": "F41.0"
+  },
+  {
+   "kod": "sosyal-anksiyete",
+   "grup": "durum",
+   "ad": "Sosyal anksiyete bozukluğu",
+   "en": "Social anxiety disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q281928",
+   "icd10": "F40.1"
+  },
+  {
+   "kod": "agorafobi",
+   "grup": "durum",
+   "ad": "Agorafobi",
+   "en": "Agoraphobia",
+   "tip": "MedicalCondition",
+   "wikidata": "Q174589",
+   "icd10": "F40.0"
+  },
+  {
+   "kod": "ozgul-fobi",
+   "grup": "durum",
+   "ad": "Özgül fobiler",
+   "en": "Specific phobia",
+   "tip": "MedicalCondition",
+   "wikidata": "Q2015728",
+   "icd10": null
+  },
+  {
+   "kod": "okb",
+   "grup": "durum",
+   "ad": "Obsesif kompulsif bozukluk",
+   "en": "Obsessive-compulsive disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q178190",
+   "icd10": "F42"
+  },
+  {
+   "kod": "tssb",
+   "grup": "durum",
+   "ad": "Travma sonrası stres bozukluğu",
+   "en": "Post-traumatic stress disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q202387",
+   "icd10": "F43.1"
+  },
+  {
+   "kod": "uyum-bozuklugu",
+   "grup": "durum",
+   "ad": "Uyum bozukluğu",
+   "en": "Adjustment disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q317158",
+   "icd10": "F43.2"
+  },
+  {
+   "kod": "dehb",
+   "grup": "durum",
+   "ad": "Dikkat eksikliği ve hiperaktivite bozukluğu",
+   "en": "Attention deficit hyperactivity disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q181923",
+   "icd10": "F90.0"
+  },
+  {
+   "kod": "otizm",
+   "grup": "durum",
+   "ad": "Otizm spektrum bozukluğu",
+   "en": "Autism spectrum disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q1436063",
+   "icd10": null
+  },
+  {
+   "kod": "ogrenme-guclugu",
+   "grup": "durum",
+   "ad": "Özgül öğrenme güçlüğü",
+   "en": "Learning disability",
+   "tip": "MedicalCondition",
+   "wikidata": "Q860740",
+   "icd10": null
+  },
+  {
+   "kod": "bipolar",
+   "grup": "durum",
+   "ad": "Bipolar bozukluk",
+   "en": "Bipolar disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q131755",
+   "icd10": "F31"
+  },
+  {
+   "kod": "sizofreni",
+   "grup": "durum",
+   "ad": "Şizofreni",
+   "en": "Schizophrenia",
+   "tip": "MedicalCondition",
+   "wikidata": "Q41112",
+   "icd10": "F20"
+  },
+  {
+   "kod": "psikoz",
+   "grup": "durum",
+   "ad": "Psikoz",
+   "en": "Psychosis",
+   "tip": "MedicalCondition",
+   "wikidata": "Q170082",
+   "icd10": null
+  },
+  {
+   "kod": "kisilik-bozukluklari",
+   "grup": "durum",
+   "ad": "Kişilik bozuklukları",
+   "en": "Personality disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q270673",
+   "icd10": "F60"
+  },
+  {
+   "kod": "sinirda-kisilik",
+   "grup": "durum",
+   "ad": "Sınırda (borderline) kişilik bozukluğu",
+   "en": "Borderline personality disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q208166",
+   "icd10": "F60.3"
+  },
+  {
+   "kod": "yeme-bozukluklari",
+   "grup": "durum",
+   "ad": "Yeme bozuklukları",
+   "en": "Eating disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q373822",
+   "icd10": "F50"
+  },
+  {
+   "kod": "anoreksiya",
+   "grup": "durum",
+   "ad": "Anoreksiya nervoza",
+   "en": "Anorexia nervosa",
+   "tip": "MedicalCondition",
+   "wikidata": "Q131749",
+   "icd10": "F50.0"
+  },
+  {
+   "kod": "bulimiya",
+   "grup": "durum",
+   "ad": "Bulimiya nervoza",
+   "en": "Bulimia nervosa",
+   "tip": "MedicalCondition",
+   "wikidata": "Q64513386",
+   "icd10": "F50.2"
+  },
+  {
+   "kod": "uykusuzluk",
+   "grup": "durum",
+   "ad": "Uykusuzluk (insomnia)",
+   "en": "Insomnia",
+   "tip": "MedicalCondition",
+   "wikidata": "Q1869874",
+   "icd10": "F51.0"
+  },
+  {
+   "kod": "uyku-bozukluklari",
+   "grup": "durum",
+   "ad": "Uyku bozuklukları",
+   "en": "Sleep disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q177190",
+   "icd10": null
+  },
+  {
+   "kod": "madde-bagimliligi",
+   "grup": "durum",
+   "ad": "Madde bağımlılığı",
+   "en": "Substance dependence",
+   "tip": "MedicalCondition",
+   "wikidata": "Q3378593",
+   "icd10": null
+  },
+  {
+   "kod": "alkol-bagimliligi",
+   "grup": "durum",
+   "ad": "Alkol bağımlılığı",
+   "en": "Alcohol dependence",
+   "tip": "MedicalCondition",
+   "wikidata": "Q4713263",
+   "icd10": "F10.2"
+  },
+  {
+   "kod": "nikotin-bagimliligi",
+   "grup": "durum",
+   "ad": "Sigara (nikotin) bağımlılığı",
+   "en": "Nicotine dependence",
+   "tip": "MedicalCondition",
+   "wikidata": "Q18553444",
+   "icd10": null
+  },
+  {
+   "kod": "kumar-bagimliligi",
+   "grup": "durum",
+   "ad": "Kumar bağımlılığı",
+   "en": "Problem gambling",
+   "tip": "MedicalCondition",
+   "wikidata": "Q748309",
+   "icd10": "F63.0"
+  },
+  {
+   "kod": "internet-bagimliligi",
+   "grup": "durum",
+   "ad": "İnternet bağımlılığı",
+   "en": "Internet use disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q831735",
+   "icd10": null
+  },
+  {
+   "kod": "oyun-bagimliligi",
+   "grup": "durum",
+   "ad": "Oyun bağımlılığı",
+   "en": "Video game addiction",
+   "tip": "MedicalCondition",
+   "wikidata": "Q16058933",
+   "icd10": null
+  },
+  {
+   "kod": "dogum-sonrasi-depresyon",
+   "grup": "durum",
+   "ad": "Doğum sonrası depresyon",
+   "en": "Postpartum depression",
+   "tip": "MedicalCondition",
+   "wikidata": "Q935129",
+   "icd10": null
+  },
+  {
+   "kod": "hastalik-kaygisi",
+   "grup": "durum",
+   "ad": "Hastalık kaygısı (hipokondri)",
+   "en": "Hypochondriasis",
+   "tip": "MedicalCondition",
+   "wikidata": "Q105434",
+   "icd10": null
+  },
+  {
+   "kod": "somatik-belirti",
+   "grup": "durum",
+   "ad": "Somatik belirti bozukluğu",
+   "en": "Somatic symptom disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q936549",
+   "icd10": null
+  },
+  {
+   "kod": "ayrilma-kaygisi",
+   "grup": "durum",
+   "ad": "Ayrılma kaygısı bozukluğu",
+   "en": "Separation anxiety disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q2300749",
+   "icd10": "F93.0"
+  },
+  {
+   "kod": "secici-mutizm",
+   "grup": "durum",
+   "ad": "Seçici konuşmazlık (selektif mutizm)",
+   "en": "Selective mutism",
+   "tip": "MedicalCondition",
+   "wikidata": "Q377493",
+   "icd10": "F94.0"
+  },
+  {
+   "kod": "okul-reddi",
+   "grup": "durum",
+   "ad": "Okul reddi",
+   "en": "School refusal",
+   "tip": "MedicalCondition",
+   "wikidata": "Q1316515",
+   "icd10": null
+  },
+  {
+   "kod": "tik-bozukluklari",
+   "grup": "durum",
+   "ad": "Tik bozuklukları",
+   "en": "Tic disorder",
+   "tip": "MedicalCondition",
+   "wikidata": "Q1077139",
+   "icd10": null
+  },
+  {
+   "kod": "enurezis",
+   "grup": "durum",
+   "ad": "Altını ıslatma (enürezis)",
+   "en": "Enuresis",
+   "tip": "MedicalCondition",
+   "wikidata": "Q318005",
+   "icd10": "F98.0"
+  },
+  {
+   "kod": "trikotillomani",
+   "grup": "durum",
+   "ad": "Saç yolma (trikotillomani)",
+   "en": "Trichotillomania",
+   "tip": "MedicalCondition",
+   "wikidata": "Q608259",
+   "icd10": "F63.3"
+  },
+  {
+   "kod": "kendine-zarar",
+   "grup": "durum",
+   "ad": "Kendine zarar verme",
+   "en": "Self-harm",
+   "tip": "MedicalCondition",
+   "wikidata": "Q622527",
+   "icd10": null
+  },
+  {
+   "kod": "cinsel-islev",
+   "grup": "durum",
+   "ad": "Cinsel işlev bozuklukları",
+   "en": "Sexual dysfunction",
+   "tip": "MedicalCondition",
+   "wikidata": "Q1137463",
+   "icd10": null
+  },
+  {
+   "kod": "vajinismus",
+   "grup": "durum",
+   "ad": "Vajinismus",
+   "en": "Vaginismus",
+   "tip": "MedicalCondition",
+   "wikidata": "Q1128431",
+   "icd10": null
+  },
+  {
+   "kod": "demans",
+   "grup": "durum",
+   "ad": "Demans",
+   "en": "Dementia",
+   "tip": "MedicalCondition",
+   "wikidata": "Q83030",
+   "icd10": null
+  },
+  {
+   "kod": "stres",
+   "grup": "konu",
+   "ad": "Stres",
+   "en": "Psychological stress",
+   "tip": "Thing",
+   "wikidata": "Q3500368",
+   "icd10": null
+  },
+  {
+   "kod": "travma",
+   "grup": "konu",
+   "ad": "Psikolojik travma",
+   "en": "Psychological trauma",
+   "tip": "Thing",
+   "wikidata": "Q654426",
+   "icd10": null
+  },
+  {
+   "kod": "yas",
+   "grup": "konu",
+   "ad": "Yas ve kayıp",
+   "en": "Grief",
+   "tip": "Thing",
+   "wikidata": "Q1026040",
+   "icd10": null
+  },
+  {
+   "kod": "ofke-kontrolu",
+   "grup": "konu",
+   "ad": "Öfke kontrolü",
+   "en": "Anger management",
+   "tip": "Thing",
+   "wikidata": "Q574559",
+   "icd10": null
+  },
+  {
+   "kod": "benlik-saygisi",
+   "grup": "konu",
+   "ad": "Benlik saygısı",
+   "en": "Self-esteem",
+   "tip": "Thing",
+   "wikidata": "Q10981881",
+   "icd10": null
+  },
+  {
+   "kod": "baglanma",
+   "grup": "konu",
+   "ad": "Yetişkin bağlanması ve ilişkiler",
+   "en": "Attachment in adults",
+   "tip": "Thing",
+   "wikidata": "Q16243237",
+   "icd10": null
+  },
+  {
+   "kod": "mukemmeliyetcilik",
+   "grup": "konu",
+   "ad": "Mükemmeliyetçilik",
+   "en": "Perfectionism",
+   "tip": "Thing",
+   "wikidata": "Q1121749",
+   "icd10": null
+  },
+  {
+   "kod": "erteleme",
+   "grup": "konu",
+   "ad": "Erteleme",
+   "en": "Procrastination",
+   "tip": "Thing",
+   "wikidata": "Q330104",
+   "icd10": null
+  },
+  {
+   "kod": "mobbing",
+   "grup": "konu",
+   "ad": "İş yerinde mobbing",
+   "en": "Workplace bullying",
+   "tip": "Thing",
+   "wikidata": "Q2273650",
+   "icd10": null
+  },
+  {
+   "kod": "bosanma",
+   "grup": "konu",
+   "ad": "Boşanma süreci",
+   "en": "Divorce",
+   "tip": "Thing",
+   "wikidata": "Q93190",
+   "icd10": null
+  },
+  {
+   "kod": "ergenlik",
+   "grup": "konu",
+   "ad": "Ergenlik dönemi",
+   "en": "Adolescence",
+   "tip": "Thing",
+   "wikidata": "Q131774",
+   "icd10": null
+  },
+  {
+   "kod": "cocuk-gelisimi",
+   "grup": "konu",
+   "ad": "Çocuk gelişimi",
+   "en": "Child development",
+   "tip": "Thing",
+   "wikidata": "Q407784",
+   "icd10": null
+  },
+  {
+   "kod": "psikolojik-saglamlik",
+   "grup": "konu",
+   "ad": "Psikolojik sağlamlık",
+   "en": "Psychological resilience",
+   "tip": "Thing",
+   "wikidata": "Q4105337",
+   "icd10": null
+  },
+  {
+   "kod": "psikolojik-siddet",
+   "grup": "konu",
+   "ad": "Psikolojik şiddet",
+   "en": "Psychological abuse",
+   "tip": "Thing",
+   "wikidata": "Q1339137",
+   "icd10": null
+  },
+  {
+   "kod": "psikoterapi",
+   "grup": "yontem",
+   "ad": "Psikoterapi",
+   "en": "Psychotherapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q183257",
+   "icd10": null
+  },
+  {
+   "kod": "bdt",
+   "grup": "yontem",
+   "ad": "Bilişsel davranışçı terapi",
+   "en": "Cognitive behavioral therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q1147152",
+   "icd10": null
+  },
+  {
+   "kod": "emdr",
+   "grup": "yontem",
+   "ad": "EMDR",
+   "en": "Eye movement desensitization and reprocessing",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q1385716",
+   "icd10": null
+  },
+  {
+   "kod": "sema-terapi",
+   "grup": "yontem",
+   "ad": "Şema terapi",
+   "en": "Schema therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q172195",
+   "icd10": null
+  },
+  {
+   "kod": "act",
+   "grup": "yontem",
+   "ad": "Kabul ve kararlılık terapisi",
+   "en": "Acceptance and commitment therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q424533",
+   "icd10": null
+  },
+  {
+   "kod": "dbt",
+   "grup": "yontem",
+   "ad": "Diyalektik davranış terapisi",
+   "en": "Dialectical behavior therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q1208421",
+   "icd10": null
+  },
+  {
+   "kod": "psikodinamik",
+   "grup": "yontem",
+   "ad": "Psikodinamik terapi",
+   "en": "Psychodynamic psychotherapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q2279219",
+   "icd10": null
+  },
+  {
+   "kod": "aile-terapisi",
+   "grup": "yontem",
+   "ad": "Aile terapisi",
+   "en": "Family therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q870449",
+   "icd10": null
+  },
+  {
+   "kod": "cift-terapisi",
+   "grup": "yontem",
+   "ad": "Çift ve evlilik terapisi",
+   "en": "Couples therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q1423426",
+   "icd10": null
+  },
+  {
+   "kod": "oyun-terapisi",
+   "grup": "yontem",
+   "ad": "Oyun terapisi",
+   "en": "Play therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q1542331",
+   "icd10": null
+  },
+  {
+   "kod": "grup-terapisi",
+   "grup": "yontem",
+   "ad": "Grup terapisi",
+   "en": "Group psychotherapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q837393",
+   "icd10": null
+  },
+  {
+   "kod": "cinsel-terapi",
+   "grup": "yontem",
+   "ad": "Cinsel terapi",
+   "en": "Sex therapy",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q138686",
+   "icd10": null
+  },
+  {
+   "kod": "online-terapi",
+   "grup": "yontem",
+   "ad": "Online terapi",
+   "en": "Online counseling",
+   "tip": "MedicalTherapy",
+   "wikidata": "Q3555418",
+   "icd10": null
+  },
+  {
+   "kod": "psikolojik-test",
+   "grup": "degerlendirme",
+   "ad": "Psikolojik test ve değerlendirme",
+   "en": "Psychological testing",
+   "tip": "Thing",
+   "wikidata": "Q873512",
+   "icd10": null
+  },
+  {
+   "kod": "noropsikolojik-test",
+   "grup": "degerlendirme",
+   "ad": "Nöropsikolojik değerlendirme",
+   "en": "Neuropsychological test",
+   "tip": "Thing",
+   "wikidata": "Q3818443",
+   "icd10": null
+  },
+  {
+   "kod": "zeka-testi",
+   "grup": "degerlendirme",
+   "ad": "Zekâ testi",
+   "en": "Intelligence test",
+   "tip": "Thing",
+   "wikidata": "Q170277",
+   "icd10": null
+  }
+ ]
+}

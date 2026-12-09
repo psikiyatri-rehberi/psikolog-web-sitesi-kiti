@@ -1,0 +1,73 @@
+{
+  "aciklama": "Türkiye'de ruh sağlığı alanındaki meslekler ve her birinin yapılandırılmış veride nasıl gösterileceği. Kaynak: 1219 sayılı Kanun ek madde 13; ISCO-08.",
+  "meslekler": {
+    "psikolog": {
+      "ad": "Psikolog",
+      "unvanlar": ["Psk."],
+      "sart": "Psikoloji lisans diploması.",
+      "saglik_meslegi": true,
+      "isletme_tipi": "MedicalBusiness",
+      "isco": "2634",
+      "isco_ad": "Psychologists",
+      "alan": "psikoloji",
+      "tibbi_brans": null
+    },
+    "uzman_psikolog": {
+      "ad": "Uzman Psikolog",
+      "unvanlar": ["Uzm. Psk."],
+      "sart": "Psikoloji lisansı üzerine psikoloji alanında yüksek lisans.",
+      "saglik_meslegi": true,
+      "isletme_tipi": "MedicalBusiness",
+      "isco": "2634",
+      "isco_ad": "Psychologists",
+      "alan": "psikoloji",
+      "tibbi_brans": null
+    },
+    "klinik_psikolog": {
+      "ad": "Klinik Psikolog",
+      "unvanlar": ["Uzm. Kl. Psk.", "Kl. Psk."],
+      "sart": "1219 sayılı Kanun ek madde 13(a): psikoloji ya da psikolojik danışma ve rehberlik lisansı üzerine klinik psikoloji yüksek lisansı; ya da başka bir lisans üzerine psikoloji veya klinik psikoloji yüksek lisansına ek olarak klinik psikoloji doktorası.",
+      "saglik_meslegi": true,
+      "isletme_tipi": "MedicalBusiness",
+      "isco": "2634",
+      "isco_ad": "Psychologists",
+      "alan": "klinik-psikoloji",
+      "tibbi_brans": null
+    },
+    "psikolojik_danisman": {
+      "ad": "Psikolojik Danışman",
+      "unvanlar": ["Psk. Dan."],
+      "sart": "Psikolojik danışma ve rehberlik (PDR) lisans diploması. 1219 sayılı Kanun'da sağlık meslek mensubu olarak sayılmaz; psikolog unvanı kullanılamaz.",
+      "saglik_meslegi": false,
+      "isletme_tipi": "LocalBusiness",
+      "isco": "2635",
+      "isco_ad": "Social work and counselling professionals",
+      "alan": "psikolojik-danismanlik",
+      "tibbi_brans": null
+    },
+    "psikiyatrist": {
+      "ad": "Psikiyatrist",
+      "tam_ad": "Ruh Sağlığı ve Hastalıkları Uzmanı",
+      "unvanlar": ["Uzm. Dr.", "Doç. Dr.", "Prof. Dr."],
+      "sart": "Tıp fakültesi diploması ve Ruh Sağlığı ve Hastalıkları alanında tıpta uzmanlık belgesi.",
+      "saglik_meslegi": true,
+      "isletme_tipi": "IndividualPhysician",
+      "isco": "2212",
+      "isco_ad": "Specialist medical practitioners",
+      "alan": "psikiyatri",
+      "tibbi_brans": "https://schema.org/Psychiatric"
+    },
+    "cocuk_psikiyatristi": {
+      "ad": "Çocuk ve Ergen Psikiyatristi",
+      "tam_ad": "Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları Uzmanı",
+      "unvanlar": ["Uzm. Dr.", "Doç. Dr.", "Prof. Dr."],
+      "sart": "Tıp fakültesi diploması ve Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları alanında tıpta uzmanlık belgesi.",
+      "saglik_meslegi": true,
+      "isletme_tipi": "IndividualPhysician",
+      "isco": "2212",
+      "isco_ad": "Specialist medical practitioners",
+      "alan": "cocuk-ergen-psikiyatrisi",
+      "tibbi_brans": "https://schema.org/Psychiatric"
+    }
+  }
+}

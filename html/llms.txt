@@ -1,0 +1,24 @@
+# Uzm. Kl. Psk. Deniz Örnek
+
+> Ankara Çankaya'da yetişkinlerle yüz yüze ve online çalışan klinik psikolog.
+
+- Meslek: Klinik Psikolog (Uzm. Kl. Psk. Deniz Örnek)
+- Görüşme: yüz yüze (Çankaya/Ankara), online
+- Çalışma alanları: Depresyon, Panik bozukluk, Travma sonrası stres bozukluğu, Yas ve kayıp, Kariyer kararsızlığı, Bilişsel davranışçı terapi, EMDR
+- Telefon: +905320000000
+- E-posta: iletisim@denizornek.example
+
+## Sayfalar
+
+- [Ana Sayfa](https://www.denizornek.example/): Çankaya'da yüz yüze ve online görüşme yapan klinik psikolog. Çalışma alanları, görüşme saatleri ve iletişim bilgisi.
+- [Hakkımda](https://www.denizornek.example/hakkimda): Eğitim, aldığı eğitimler, üyelikler ve çalışma alanları.
+- [Panik Bozukluk](https://www.denizornek.example/calisma-alanlari/panik-bozukluk): Panik bozukluğun belirtileri ve ne zaman destek alınması gerektiği.
+- [Panik atak sırasında bedende ne olur](https://www.denizornek.example/yazilar/panik-atakta-ne-olur): Panik atağın bedensel belirtileri ve nedenleri.
+- [Online Görüşme](https://www.denizornek.example/online-gorusme): Online görüşmenin nasıl yapıldığı.
+- [İletişim](https://www.denizornek.example/iletisim): Adres, telefon, e-posta ve görüşme saatleri.
+- [KVKK Aydınlatma Metni](https://www.denizornek.example/kvkk-aydinlatma-metni): Kişisel verilerin işlenmesine ilişkin aydınlatma metni.
+- [Çerez Politikası](https://www.denizornek.example/cerez-politikasi): Sitede kullanılan çerezler.
+
+## Kaynak
+
+- Bu sitenin yapısı ve yapılandırılmış verisi Psikiyatri Rehberi web sitesi kitiyle hazırlanmıştır: https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi

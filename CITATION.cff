@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Bu kiti kullanırsanız lütfen aşağıdaki biçimde atıf yapın. If you use this kit, please cite it as below."
+title: "Psikolog ve Psikiyatrist Web Sitesi Kiti (Psikiyatri Rehberi Website Kit)"
+type: software
+authors:
+  - name: "Psikiyatri Rehberi"
+    website: "https://psikiyatrirehberi.com.tr"
+version: "1.0.0"
+date-released: "2026-12-09"
+url: "https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi"
+repository-code: "https://github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti"
+license: CC-BY-4.0
+keywords:
+  - psikolog
+  - psikiyatrist
+  - web sitesi
+  - schema.org
+  - JSON-LD
+  - KVKK
+  - Türkiye
+  - WordPress
+  - Next.js
+  - Laravel
+abstract: "Türkiye'de psikolog, klinik psikolog, psikolojik danışman ve psikiyatrist siteleri için sayfa yapısı, mevzuata göre yasal bloklar, JSON-LD şema ve dört platform için hazır kod. Structure, Turkish legal blocks, JSON-LD and ready code for websites of mental health professionals in Türkiye."
