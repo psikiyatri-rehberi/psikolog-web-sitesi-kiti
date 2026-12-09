@@ -627,6 +627,7 @@ Bütün dosyalar tek pakette: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehbe
 | H14 | Telefonu şemaya "0532 …" biçiminde yazmak | `+90…` (çekirdek çevirir) |
 | H15 | "Ankara'nın en iyi psikoloğu" başlığı | "Uzm. Kl. Psk. Deniz Örnek – Klinik Psikolog, Çankaya Ankara" |
 | H16 | "Hemen randevu alın" yanıp sönen düğmeler | "İletişim ve randevu bilgisi" |
+| H17 | İlaç anlatan yazının `about` alanında `Drug` türü | `Substance` (schema.org'da `Drug` aynı zamanda `Product`'ın alt türü; Google ürün sanıp fiyat ya da puan ister, Search Console'da "Ürün snippet'leri" hatası çıkar) |
 
 ## 11. Kaynaklar
 
@@ -658,7 +659,7 @@ Teknik:
 
 Sürüm geçmişi:
 
-- 1.0.1 (9 Aralık 2026): WordPress eklentisi SEO eklentilerinin şemasını yalnız ayarlar kaydedilmiş ve uzman bilgisi hatasızken kapatır, hatalı bilgide kendi şemasını da basmaz; Next.js paketine yazı listesi sayfası (/yazilar) ve ortak yazı verisi; Laravel site haritası yalnız rotası olan sayfaları yazar.
+- 1.0.1 (9 Aralık 2026): WordPress eklentisi SEO eklentilerinin şemasını yalnız ayarlar kaydedilmiş ve uzman bilgisi hatasızken kapatır, hatalı bilgide kendi şemasını da basmaz; Next.js paketine yazı listesi sayfası (/yazilar) ve ortak yazı verisi; Laravel site haritası yalnız rotası olan sayfaları yazar; yazılarda ilaç konusu için `Substance` kuralı (H17).
 - 1.0.0 (9 Aralık 2026): İlk sürüm. Altı meslek, 72 doğrulanmış konu, dört platform, JavaScript ve PHP çekirdeği.
 
 ## Ek A. Doğrulanmış konu listesi
