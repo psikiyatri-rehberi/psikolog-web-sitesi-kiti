@@ -3,7 +3,7 @@
  * Plugin Name:       Psikiyatri Rehberi Site Kiti
  * Plugin URI:        https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/wordpress
  * Description:       Psikolog, klinik psikolog, psikolojik danışman ve psikiyatrist siteleri için yapılandırılmış veri (JSON-LD), yasal altbilgi, KVKK ve çerez metinleri, llms.txt. Türkiye mevzuatına göre hazırlanmıştır.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Psikiyatri Rehberi
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('PRSK_SURUM', '1.0.1');
+define('PRSK_SURUM', '1.0.2');
 
 /*! Psikiyatri Rehberi Web Sitesi Kiti · şema çekirdeği (PHP 7.4+)
  *  Sürüm ve belgeler: https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
@@ -34,7 +34,7 @@ class PsikiyatriRehberiSiteKiti
 {
     const KIT = [
         'ad' => 'Psikiyatri Rehberi Web Sitesi Kiti',
-        'surum' => '1.0.1',
+        'surum' => '1.0.2',
         'url' => 'https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi',
         'lisans' => 'https://creativecommons.org/licenses/by/4.0/',
     ];

@@ -3,7 +3,7 @@ name: psikolog-web-sitesi-kiti
 description: Build, audit or fix a website for a mental health professional in Türkiye (psikolog, uzman psikolog, klinik psikolog, psikolojik danışman / PDR, psikiyatrist, çocuk ve ergen psikiyatristi). Gives the page structure, legal title rules, the legal blocks required by the Turkish health promotion regulation and KVKK, schema.org JSON-LD with verified Wikidata and ICD-10 topics, llms.txt, and ready code for plain HTML, WordPress, Laravel and Next.js. Use when the user asks for a psychologist, psychiatrist or therapist website in Turkey, "psikolog web sitesi yap", "psikiyatrist sitesi", or wants such a site checked for schema, SEO or legal compliance.
 license: CC-BY-4.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   homepage: https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 ---
 

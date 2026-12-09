@@ -1,6 +1,6 @@
 {
   "name": "psikiyatri-rehberi-site-kiti",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Türkiye'deki psikolog, psikolojik danışman ve psikiyatrist web siteleri için JSON-LD şema, yasal metin (Tanıtım Yönetmeliği, KVKK) ve llms.txt üreten çekirdek. Schema.org JSON-LD, legal texts and llms.txt for psychologist and psychiatrist websites in Türkiye.",
   "type": "module",
   "main": "./cekirdek/psikiyatri-rehberi-site-kiti.js",

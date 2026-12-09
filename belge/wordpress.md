@@ -1,6 +1,6 @@
 # WordPress ile kurulum
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 
 WordPress için kit tek dosyalık bir eklentidir: "Psikiyatri Rehberi Site Kiti". Tema ya da sayfa oluşturucu fark etmez; eklenti tasarıma dokunmaz.
 
@@ -61,7 +61,7 @@ Aşağıdaki kod eklentinin WordPress'e özgü bölümüdür. Dosyanın tamamı 
  * Plugin Name:       Psikiyatri Rehberi Site Kiti
  * Plugin URI:        https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/wordpress
  * Description:       Psikolog, klinik psikolog, psikolojik danışman ve psikiyatrist siteleri için yapılandırılmış veri (JSON-LD), yasal altbilgi, KVKK ve çerez metinleri, llms.txt. Türkiye mevzuatına göre hazırlanmıştır.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Psikiyatri Rehberi
@@ -78,7 +78,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('PRSK_SURUM', '1.0.1');
+define('PRSK_SURUM', '1.0.2');
 
 /* Çekirdek sınıf PsikiyatriRehberiSiteKiti burada yer alır (tam dosya indirme adresinde). */
 

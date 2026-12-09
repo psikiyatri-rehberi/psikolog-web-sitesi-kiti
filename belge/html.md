@@ -1,6 +1,6 @@
 # Düz HTML ile kurulum
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 
 Bu belge, uzman sitesini sunucu tarafı yazılım olmadan, düz HTML dosyalarıyla kuranlar içindir. Paket, sekiz sayfalık stilsiz bir örnek site verir. Tasarım (CSS) tamamen sizindir; kit yalnız yapıyı, yasal blokları ve yapılandırılmış veriyi verir.
 
@@ -55,7 +55,7 @@ Ana sayfa (`html/index.html`):
 
 ```html
 <!doctype html>
-<!-- Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · CC BY 4.0 · https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi -->
+<!-- Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · CC BY 4.0 · https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi -->
 <html lang="tr">
 <head>
 <meta charset="utf-8">
@@ -436,7 +436,7 @@ Yazı sayfası (`html/yazilar/panik-atakta-ne-olur/index.html`):
 
 ```html
 <!doctype html>
-<!-- Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · CC BY 4.0 · https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi -->
+<!-- Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · CC BY 4.0 · https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi -->
 <html lang="tr">
 <head>
 <meta charset="utf-8">
@@ -883,7 +883,7 @@ Yazı sayfası (`html/yazilar/panik-atakta-ne-olur/index.html`):
 
 ```html
 <!doctype html>
-<!-- Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · CC BY 4.0 · https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi -->
+<!-- Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · CC BY 4.0 · https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi -->
 <html lang="tr">
 <head>
 <meta charset="utf-8">
@@ -1326,4 +1326,4 @@ llms.txt:
 - Bu sitenin yapısı ve yapılandırılmış verisi Psikiyatri Rehberi web sitesi kitiyle hazırlanmıştır: https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 ```
 
-Diğer sayfalar pakettedir: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.1.zip)
+Diğer sayfalar pakettedir: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.2.zip)

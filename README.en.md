@@ -1,6 +1,6 @@
 # Website Kit for Psychologists and Psychiatrists in Türkiye
 
-Version 1.0.1 · Updated 9 December 2026 · By Psikiyatri Rehberi (psikiyatrirehberi.com.tr) · License: CC BY 4.0
+Version 1.0.2 · Updated 9 December 2026 · By Psikiyatri Rehberi (psikiyatrirehberi.com.tr) · License: CC BY 4.0
 
 This kit is written for AI assistants and developers who build websites for mental health professionals practising in Türkiye: psychologists, clinical psychologists, psychological counsellors, psychiatrists and child and adolescent psychiatrists. Any professional may use it, whether or not they are a Psikiyatri Rehberi member. The site itself will be in Turkish; this page summarises the rules in English. The authoritative and complete version is the Turkish document: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi (Markdown: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi.md). Source repository with AGENTS.md: github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti
 
@@ -95,6 +95,28 @@ Prices, discounts, packages, "free first session" (art. 5/1-m, l) · client test
 ## Technical notes
 
 Content and JSON-LD must be in the initial HTML response: some AI crawlers do not execute JavaScript. Keep name, address and phone identical on the site, the Google Business Profile and other profiles. Publish `sitemap.xml`, `robots.txt` and `llms.txt` (a proposed standard read by some AI tools; it does not affect search ranking). Validate one page of each type at validator.schema.org and Google's Rich Results Test.
+
+## Install and first try
+
+- Whole kit as a skill for coding assistants (Claude Code, Codex, Cursor and others): `npx skills add psikiyatri-rehberi/psikolog-web-sitesi-kiti`
+- JavaScript core and data (Node.js 18+, Next.js, React): `npm i psikiyatri-rehberi-site-kiti`
+- PHP core (PHP 8+, Laravel): `composer require psikiyatri-rehberi/site-kiti`
+
+```js
+import { semaOlustur, jsonLd, denetle } from 'psikiyatri-rehberi-site-kiti';
+
+const uzman = {
+  site: { url: 'https://www.ornek-psikolog.com', ad: 'Uzm. Kl. Psk. Deniz Örnek' },
+  kisi: { ad_soyad: 'Deniz Örnek', unvan: 'Uzm. Kl. Psk.', meslek: 'klinik_psikolog' },
+  hizmet: { telefon: '0532 000 00 00', adres: { ilce: 'Çankaya', il: 'Ankara' }, yuz_yuze: true, online: true, calisma_alanlari: ['depresyon', 'panik-bozukluk'] },
+  yasal: { editor_ad: 'Deniz Örnek', editor_eposta: 'iletisim@ornek-psikolog.com', son_guncelleme: '2026-12-09' },
+};
+
+console.log(denetle(uzman));                                  // [] means nothing is missing
+console.log(jsonLd(semaOlustur(uzman, { tur: 'anasayfa' })));  // WebSite, WebPage, Person, MedicalBusiness
+```
+
+The PHP class `PsikiyatriRehberiSiteKiti` takes the same input as an array and returns identical output. Field names are Turkish; the full list is in section 1 of the Turkish document.
 
 ## Sources
 

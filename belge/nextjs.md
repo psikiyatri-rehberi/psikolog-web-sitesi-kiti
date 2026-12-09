@@ -1,6 +1,6 @@
 # Next.js ve React ile kurulum
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 
 Next.js App Router (13.4 ve üstü) için. Çekirdek bağımlılıksız bir JavaScript modülüdür; TypeScript projelerinde de çalışır (`allowJs` açık olmalı ya da dosya `.ts` olarak kopyalanabilir).
 

@@ -1,6 +1,6 @@
 # Şema örnekleri
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 
 Bu belgedeki bloklar, kitin çekirdeğinin ana belgenin Bölüm 1'indeki örnek uzmanla (kurgusal bir klinik psikolog) ürettiği tam JSON-LD çıktısı ve yasal metinlerdir. Kendi uzmanınız için aynı çıktıyı çekirdekle ya da kit sayfasındaki şema oluşturucuyla üretin; bu blokları elle kopyalayıp değiştirmeyin.
 

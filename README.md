@@ -1,6 +1,6 @@
 # Psikolog ve Psikiyatrist Web Sitesi Kiti
 
-Sürüm 1.0.1 · Son güncelleme 9 Aralık 2026 · Hazırlayan: Psikiyatri Rehberi · Lisans: CC BY 4.0
+Sürüm 1.0.2 · Son güncelleme 9 Aralık 2026 · Hazırlayan: Psikiyatri Rehberi · Lisans: CC BY 4.0
 
 Bu kit, Türkiye'de çalışan psikolog, uzman psikolog, klinik psikolog, psikolojik danışman, psikiyatrist ve çocuk ve ergen psikiyatristleri için web sitesi kuran yapay zekâ asistanları ve geliştiriciler için hazırlandı. Uzmanın Psikiyatri Rehberi üyesi olup olmaması fark etmez; kit herkesin kullanımına açıktır.
 
@@ -542,7 +542,46 @@ Hangisi seçilmeli:
 
 Önemli: Bazı yapay zekâ tarayıcıları sayfadaki JavaScript'i çalıştırmaz. İçerik ve JSON-LD tarayıcıda sonradan oluşturulursa bu sistemler boş bir sayfa görür. Sayfalar sunucuda ya da derleme sırasında HTML olarak üretilmelidir.
 
-Bütün dosyalar tek pakette: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.1.zip)
+Bütün dosyalar tek pakette: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.2.zip)
+
+### 6.1 Kurulum ve ilk deneme
+
+| Komut | Ne kurar |
+| --- | --- |
+| `npx skills add psikiyatri-rehberi/psikolog-web-sitesi-kiti` | Kitin tamamı, kodlama asistanına (Claude Code, Codex, Cursor ve benzerleri) beceri olarak |
+| `npm i psikiyatri-rehberi-site-kiti` | JavaScript çekirdeği ve veri dosyaları (Node.js 18 ve üstü, Next.js, React) |
+| `composer require psikiyatri-rehberi/site-kiti` | PHP çekirdeği (PHP 8 ve üstü, Laravel) |
+
+Çekirdeğin ne ürettiğini birkaç satırda görmek için:
+
+```js
+import { semaOlustur, jsonLd, denetle } from 'psikiyatri-rehberi-site-kiti';
+
+const uzman = {
+  site: { url: 'https://www.ornek-psikolog.com', ad: 'Uzm. Kl. Psk. Deniz Örnek' },
+  kisi: { ad_soyad: 'Deniz Örnek', unvan: 'Uzm. Kl. Psk.', meslek: 'klinik_psikolog' },
+  hizmet: {
+    telefon: '0532 000 00 00',
+    adres: { ilce: 'Çankaya', il: 'Ankara' },
+    yuz_yuze: true,
+    online: true,
+    calisma_alanlari: ['depresyon', 'panik-bozukluk'],
+  },
+  yasal: { editor_ad: 'Deniz Örnek', editor_eposta: 'iletisim@ornek-psikolog.com', son_guncelleme: '2026-12-09' },
+};
+
+console.log(denetle(uzman));                                  // [] ise eksik yok
+console.log(jsonLd(semaOlustur(uzman, { tur: 'anasayfa' })));  // WebSite, WebPage, Person, MedicalBusiness
+```
+
+PHP'de aynı girdi dizi olarak verilir ve birebir aynı çıktı alınır:
+
+```php
+PsikiyatriRehberiSiteKiti::denetle($uzman);
+echo PsikiyatriRehberiSiteKiti::jsonLd(PsikiyatriRehberiSiteKiti::semaOlustur($uzman, ['tur' => 'anasayfa']));
+```
+
+Alanların tamamı bölüm 1'de, sayfa türleri bölüm 5.4'te. Sayfaya basarken `semaEtiketi(uzman, sayfa)` doğrudan `<script type="application/ld+json">` etiketini verir; yasal metinler `yasalMetin(uzman, tur)` ile, llms.txt `llmsTxt(uzman, sayfalar)` ile üretilir.
 
 ## 7. Yapmayın listesi
 
@@ -654,11 +693,15 @@ Teknik:
 - Düz metin (Markdown): psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi.md
 - İngilizce: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/en
 - Veri dosyaları: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/veri/konular.json, meslekler.json, yasal.json
-- Paket: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.1.zip)
-- GitHub deposu: github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti (kodlama asistanları için AGENTS.md ve .cursorrules dahil)
+- Paket: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.2.zip)
+- GitHub deposu: github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti (kodlama asistanları için AGENTS.md, SKILL.md ve .cursorrules dahil)
+- npm: npmjs.com/package/psikiyatri-rehberi-site-kiti
+- Packagist (Composer): packagist.org/packages/psikiyatri-rehberi/site-kiti
+- Yapay zekâ becerisi: skills.sh/psikiyatri-rehberi/psikolog-web-sitesi-kiti
 
 Sürüm geçmişi:
 
+- 1.0.2 (9 Aralık 2026): Kurulum ve ilk deneme bölümü (6.1); kit npm (psikiyatri-rehberi-site-kiti), Composer (psikiyatri-rehberi/site-kiti) ve yapay zekâ becerisi (npx skills add) olarak kurulabiliyor.
 - 1.0.1 (9 Aralık 2026): WordPress eklentisi SEO eklentilerinin şemasını yalnız ayarlar kaydedilmiş ve uzman bilgisi hatasızken kapatır, hatalı bilgide kendi şemasını da basmaz; Next.js paketine yazı listesi sayfası (/yazilar) ve ortak yazı verisi; Laravel site haritası yalnız rotası olan sayfaları yazar; yazılarda ilaç konusu için `Substance` kuralı (H17).
 - 1.0.0 (9 Aralık 2026): İlk sürüm. Altı meslek, 72 doğrulanmış konu, dört platform, JavaScript ve PHP çekirdeği.
 

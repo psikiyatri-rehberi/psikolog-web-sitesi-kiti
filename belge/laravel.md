@@ -1,6 +1,6 @@
 # Laravel ile kurulum
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.2 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 
 Laravel 10 ve üstü için. Kit; uzman bilgilerini tek bir JSON dosyasında tutar, çekirdek sınıfla JSON-LD ve yasal metinleri üretir, Blade parçalarıyla sayfalara koyar.
 
