@@ -1,6 +1,6 @@
 # Psikolog ve Psikiyatrist Web Sitesi Kiti
 
-Sürüm 1.0.0 · Son güncelleme 9 Aralık 2026 · Hazırlayan: Psikiyatri Rehberi · Lisans: CC BY 4.0
+Sürüm 1.0.1 · Son güncelleme 9 Aralık 2026 · Hazırlayan: Psikiyatri Rehberi · Lisans: CC BY 4.0
 
 Bu kit, Türkiye'de çalışan psikolog, uzman psikolog, klinik psikolog, psikolojik danışman, psikiyatrist ve çocuk ve ergen psikiyatristleri için web sitesi kuran yapay zekâ asistanları ve geliştiriciler için hazırlandı. Uzmanın Psikiyatri Rehberi üyesi olup olmaması fark etmez; kit herkesin kullanımına açıktır.
 
@@ -542,7 +542,7 @@ Hangisi seçilmeli:
 
 Önemli: Bazı yapay zekâ tarayıcıları sayfadaki JavaScript'i çalıştırmaz. İçerik ve JSON-LD tarayıcıda sonradan oluşturulursa bu sistemler boş bir sayfa görür. Sayfalar sunucuda ya da derleme sırasında HTML olarak üretilmelidir.
 
-Bütün dosyalar tek pakette: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.0.zip)
+Bütün dosyalar tek pakette: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.1.zip)
 
 ## 7. Yapmayın listesi
 
@@ -653,11 +653,12 @@ Teknik:
 - Düz metin (Markdown): psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi.md
 - İngilizce: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/en
 - Veri dosyaları: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/veri/konular.json, meslekler.json, yasal.json
-- Paket: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.0.zip)
+- Paket: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/paket (psikiyatri-rehberi-site-kiti-1.0.1.zip)
 - GitHub deposu: github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti (kodlama asistanları için AGENTS.md ve .cursorrules dahil)
 
 Sürüm geçmişi:
 
+- 1.0.1 (9 Aralık 2026): WordPress eklentisi SEO eklentilerinin şemasını yalnız ayarlar kaydedilmiş ve uzman bilgisi hatasızken kapatır, hatalı bilgide kendi şemasını da basmaz; Next.js paketine yazı listesi sayfası (/yazilar) ve ortak yazı verisi; Laravel site haritası yalnız rotası olan sayfaları yazar.
 - 1.0.0 (9 Aralık 2026): İlk sürüm. Altı meslek, 72 doğrulanmış konu, dört platform, JavaScript ve PHP çekirdeği.
 
 ## Ek A. Doğrulanmış konu listesi

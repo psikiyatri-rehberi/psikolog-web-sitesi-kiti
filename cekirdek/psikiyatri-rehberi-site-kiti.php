@@ -11,7 +11,7 @@ class PsikiyatriRehberiSiteKiti
 {
     const KIT = [
         'ad' => 'Psikiyatri Rehberi Web Sitesi Kiti',
-        'surum' => '1.0.0',
+        'surum' => '1.0.1',
         'url' => 'https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi',
         'lisans' => 'https://creativecommons.org/licenses/by/4.0/',
     ];

@@ -1,0 +1,14 @@
+{
+  "title": "Psikolog ve Psikiyatrist Web Sitesi Kiti (Psikiyatri Rehberi Website Kit for Psychologists and Psychiatrists in Türkiye)",
+  "upload_type": "software",
+  "description": "<p>Türkiye'de psikolog, uzman psikolog, klinik psikolog, psikolojik danışman, psikiyatrist ve çocuk ve ergen psikiyatristleri için web sitesi kuran yapay zekâ asistanları ve geliştiriciler için kit: sayfa yapısı, unvan kuralları (1219 sayılı Kanun ek madde 13), Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik ve KVKK'ya göre yasal bloklar, doğrulanmış Wikidata kimlikleri ve ICD-10 kodlarıyla JSON-LD şema ve düz HTML, WordPress, Laravel, Next.js için hazır kod. Aynı girdiden birebir aynı çıktıyı veren JavaScript ve PHP çekirdeği içerir.</p><p>A kit for AI assistants and developers who build websites for mental health professionals in Türkiye: page structure, professional title rules, legal blocks under Turkish health promotion regulation and data protection law, JSON-LD schema with verified Wikidata identifiers and ICD-10 codes, and ready code for plain HTML, WordPress, Laravel and Next.js.</p><p>Belge / documentation: https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi</p>",
+  "creators": [{ "name": "Psikiyatri Rehberi" }],
+  "license": "cc-by-4.0",
+  "language": "tur",
+  "keywords": ["psikolog", "psikiyatrist", "web sitesi", "ruh sağlığı", "schema.org", "JSON-LD", "KVKK", "Türkiye", "WordPress", "Next.js", "Laravel", "llms.txt", "mental health", "structured data"],
+  "related_identifiers": [
+    { "identifier": "https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi", "relation": "isDocumentedBy", "resource_type": "publication-other" },
+    { "identifier": "https://github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti", "relation": "isSupplementTo", "resource_type": "software" }
+  ],
+  "communities": [{ "identifier": "psikiyatri-rehberi" }]
+}

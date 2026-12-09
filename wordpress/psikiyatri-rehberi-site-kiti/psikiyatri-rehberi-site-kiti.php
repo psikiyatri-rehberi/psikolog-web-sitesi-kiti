@@ -3,7 +3,7 @@
  * Plugin Name:       Psikiyatri Rehberi Site Kiti
  * Plugin URI:        https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi/wordpress
  * Description:       Psikolog, klinik psikolog, psikolojik danışman ve psikiyatrist siteleri için yapılandırılmış veri (JSON-LD), yasal altbilgi, KVKK ve çerez metinleri, llms.txt. Türkiye mevzuatına göre hazırlanmıştır.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Psikiyatri Rehberi
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('PRSK_SURUM', '1.0.0');
+define('PRSK_SURUM', '1.0.1');
 
 /*! Psikiyatri Rehberi Web Sitesi Kiti · şema çekirdeği (PHP 7.4+)
  *  Sürüm ve belgeler: https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
@@ -34,7 +34,7 @@ class PsikiyatriRehberiSiteKiti
 {
     const KIT = [
         'ad' => 'Psikiyatri Rehberi Web Sitesi Kiti',
-        'surum' => '1.0.0',
+        'surum' => '1.0.1',
         'url' => 'https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi',
         'lisans' => 'https://creativecommons.org/licenses/by/4.0/',
     ];
@@ -1684,6 +1684,21 @@ function prsk_uzman(): array
     return $v;
 }
 
+/** Uzman bilgisi girilmiş ve denetimde "hata" yok mu (şema yalnız bu durumda tek kaynak olabilir) */
+function prsk_uzman_gecerli(): bool
+{
+    $uzman = prsk_uzman();
+    if (!$uzman) {
+        return false;
+    }
+    foreach (PsikiyatriRehberiSiteKiti::denetle($uzman) as $b) {
+        if ($b['duzey'] === 'hata') {
+            return false;
+        }
+    }
+    return true;
+}
+
 function prsk_ayar(string $ad): bool
 {
     $ayarlar = get_option('prsk_ayarlar', []);
@@ -1757,10 +1772,10 @@ function prsk_sayfa(array $uzman): array
 // ------------------------------------------------------------------ ön yüz
 
 add_action('wp_head', function () {
-    $uzman = prsk_uzman();
-    if (!$uzman) {
+    if (!prsk_uzman_gecerli()) {
         return;
     }
+    $uzman = prsk_uzman();
     $sayfa = prsk_sayfa($uzman);
     if (!$sayfa) {
         return;
@@ -1798,9 +1813,10 @@ add_action('init', function () {
     add_filter('comments_array', '__return_empty_array', 20);
 });
 
-// Tek şema kaynağı: SEO eklentilerinin kendi şeması kapatılır (başlık, açıklama ve site haritası onlarda kalır)
+// Tek şema kaynağı: SEO eklentilerinin kendi şeması kapatılır (başlık, açıklama ve site haritası onlarda kalır).
+// Yalnız kullanıcı ayarları kaydedip bu seçeneği açık bıraktıysa ve uzman bilgisi hatasızsa; aksi hâlde site şemasız kalırdı.
 add_action('plugins_loaded', function () {
-    if (!prsk_ayar('seo_semasini_kapat')) {
+    if (!is_array(get_option('prsk_ayarlar')) || !prsk_ayar('seo_semasini_kapat') || !prsk_uzman_gecerli()) {
         return;
     }
     add_filter('wpseo_json_ld_output', '__return_false', 99);
@@ -1929,7 +1945,7 @@ function prsk_ayar_sayfasi(): void
     echo '<input type="hidden" name="action" value="prsk_kaydet">';
     echo '<p><textarea name="prsk_uzman" rows="18" class="large-text code">' . esc_textarea((string) get_option('prsk_uzman', '')) . '</textarea></p>';
     $etiketler = [
-        'seo_semasini_kapat' => 'Yoast SEO, Rank Math ve All in One SEO şemasını kapat (tek şema kaynağı bu eklenti olur)',
+        'seo_semasini_kapat' => 'Yoast SEO, Rank Math ve All in One SEO şemasını kapat (tek şema kaynağı bu eklenti olur; yalnız uzman bilgisi hatasızken uygulanır)',
         'yorumlari_kapat' => 'Yorumları kapat (danışan yorumu yayımlanamaz)',
         'altbilgi_otomatik' => 'Yasal altbilgiyi her sayfanın sonuna kendiliğinden ekle (kapalıysa [prsk_yasal tur="altbilgi"] kısa kodunu temanın altbilgisine koyun)',
         'llms_txt' => '/llms.txt dosyasını yayımla',
@@ -1972,6 +1988,6 @@ add_action('admin_notices', function () {
         return $b['duzey'] === 'hata';
     });
     if ($hatalar) {
-        echo '<div class="notice notice-error"><p>Site Kiti: ' . count($hatalar) . ' hata var; site yayına alınmadan düzeltilmeli. <a href="' . $adres . '">Ayrıntılar</a></p></div>';
+        echo '<div class="notice notice-error"><p>Site Kiti: ' . count($hatalar) . ' hata var; site yayına alınmadan düzeltilmeli. Hatalar giderilene kadar SEO eklentisinin şeması kapatılmaz ve kitin şeması da basılmaz. <a href="' . $adres . '">Ayrıntılar</a></p></div>';
     }
 });

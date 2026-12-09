@@ -1,6 +1,6 @@
 # Laravel ile kurulum
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.0 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 
 Laravel 10 ve üstü için. Kit; uzman bilgilerini tek bir JSON dosyasında tutar, çekirdek sınıfla JSON-LD ve yasal metinleri üretir, Blade parçalarıyla sayfalara koyar.
 
@@ -158,26 +158,42 @@ Route::get('/sitemap.xml', [KitController::class, 'siteHaritasi']);
 namespace App\Http\Controllers;
 
 use App\Support\PsikiyatriRehberiSiteKiti;
+use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 
 /**
  * Psikiyatri Rehberi Web Sitesi Kiti · llms.txt ve site haritası.
  * sayfalar(): sitenin herkese açık sayfaları. Yazılar veritabanındaysa onları da buraya ekleyin.
+ * Rotası olmayan adres (ör. sitede henüz /yazilar yoksa) site haritasına ve llms.txt'ye yazılmaz.
  */
 class KitController extends Controller
 {
     private function sayfalar(): array
     {
         $guncelleme = config('uzman.yasal.son_guncelleme');
-        return [
+        $sayfalar = [
             ['yol' => '/', 'baslik' => 'Ana Sayfa', 'aciklama' => config('uzman.kisi.aciklama'), 'guncelleme' => $guncelleme],
             ['yol' => '/hakkimda', 'baslik' => 'Hakkımda', 'aciklama' => 'Eğitim, aldığı eğitimler ve çalışma alanları.', 'guncelleme' => $guncelleme],
             ['yol' => '/calisma-alanlari', 'baslik' => 'Çalışma Alanları', 'aciklama' => '', 'guncelleme' => $guncelleme],
             ['yol' => '/yazilar', 'baslik' => 'Yazılar', 'aciklama' => '', 'guncelleme' => $guncelleme],
             ['yol' => '/iletisim', 'baslik' => 'İletişim', 'aciklama' => 'Adres, telefon ve görüşme saatleri.', 'guncelleme' => $guncelleme],
+            ['yol' => '/online-gorusme', 'baslik' => 'Online Görüşme', 'aciklama' => '', 'guncelleme' => $guncelleme],
             ['yol' => '/kvkk-aydinlatma-metni', 'baslik' => 'KVKK Aydınlatma Metni', 'aciklama' => '', 'guncelleme' => $guncelleme],
             ['yol' => '/cerez-politikasi', 'baslik' => 'Çerez Politikası', 'aciklama' => '', 'guncelleme' => $guncelleme],
         ];
+        return array_values(array_filter($sayfalar, function ($s) {
+            return $this->rotaVar($s['yol']);
+        }));
+    }
+
+    private function rotaVar(string $yol): bool
+    {
+        try {
+            app('router')->getRoutes()->match(Request::create($yol, 'GET'));
+            return true;
+        } catch (\Throwable $e) {
+            return false;
+        }
     }
 
     public function llms(): Response

@@ -1,6 +1,6 @@
 # Next.js ve React ile kurulum
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.0 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Ana belge: psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi
 
 Next.js App Router (13.4 ve üstü) için. Çekirdek bağımlılıksız bir JavaScript modülüdür; TypeScript projelerinde de çalışır (`allowJs` açık olmalı ya da dosya `.ts` olarak kopyalanabilir).
 
@@ -9,12 +9,14 @@ Next.js App Router (13.4 ve üstü) için. Çekirdek bağımlılıksız bir Java
 ```
 lib/psikiyatri-rehberi-site-kiti.js     Çekirdek (JSON-LD, yasal metin, llms.txt, denetim)
 data/uzman.json                          Uzman bilgileri (kitin "uzman" biçimi)
+data/yazilar.js                          Yazılar (liste, tekil sayfa, site haritası ve llms.txt aynı listeyi okur)
 components/Sema.jsx                      Sayfanın JSON-LD bloğu (sunucu bileşeni)
 components/YasalMetin.jsx                Yasal blok
 app/layout.jsx                           Kök düzen: menü ve yasal altbilgi
 app/page.jsx                             Ana sayfa
 app/hakkimda/page.jsx                    Hakkımda
 app/iletisim/page.jsx                    İletişim ve form
+app/yazilar/page.jsx                     Yazı listesi
 app/yazilar/[slug]/page.jsx              Yazı sayfası örneği
 app/kvkk-aydinlatma-metni/page.jsx       KVKK aydınlatma metni
 app/cerez-politikasi/page.jsx            Çerez politikası
@@ -136,17 +138,12 @@ export default function AnaSayfa() {
 }
 ```
 
-`app/yazilar/[slug]/page.jsx`:
+`data/yazilar.js`:
 
-```jsx
-// Örnek yazı sayfası. Yazıları kendi kaynağınızdan (Markdown, CMS) okuyun; burada tek örnek var.
-import { notFound } from 'next/navigation';
-import Link from 'next/link';
-import Sema from '@/components/Sema';
-import uzman from '@/data/uzman.json';
-import { tarihYazi } from '@/lib/psikiyatri-rehberi-site-kiti';
-
-const YAZILAR = {
+```js
+// Psikiyatri Rehberi Web Sitesi Kiti · yazılar. Kendi yazı kaynağınızı (Markdown, CMS) kullanıyorsanız bu listeyi oradan üretin;
+// yazı listesi sayfası, tekil yazı sayfası, site haritası ve llms.txt aynı listeyi okur.
+export const YAZILAR = {
   'panik-atakta-ne-olur': {
     baslik: 'Panik atak sırasında bedende ne olur',
     aciklama: 'Panik atağın bedensel belirtileri ve ne zaman destek alınması gerektiği.',
@@ -157,6 +154,55 @@ const YAZILAR = {
     saglik: true,
   },
 };
+
+/** Yayın tarihine göre yeniden eskiye */
+export function yaziListesi() {
+  return Object.entries(YAZILAR)
+    .map(([slug, y]) => ({ slug, ...y }))
+    .sort((a, b) => (a.yayin < b.yayin ? 1 : -1));
+}
+```
+
+`app/yazilar/page.jsx`:
+
+```jsx
+import Link from 'next/link';
+import Sema from '@/components/Sema';
+import { yaziListesi } from '@/data/yazilar';
+import { tarihYazi } from '@/lib/psikiyatri-rehberi-site-kiti';
+
+export const metadata = { title: 'Yazılar', description: 'Ruh sağlığı üzerine bilgilendirici yazılar.' };
+
+export default function Yazilar() {
+  const yazilar = yaziListesi();
+  return (
+    <>
+      <Sema sayfa={{ tur: 'sayfa', yol: '/yazilar', baslik: 'Yazılar', aciklama: metadata.description }} />
+      <h1>Yazılar</h1>
+      <ul>
+        {yazilar.map((y) => (
+          <li key={y.slug}>
+            <Link href={'/yazilar/' + y.slug}>{y.baslik}</Link> · <time dateTime={y.yayin}>{tarihYazi(y.yayin)}</time>
+            {y.aciklama ? <p>{y.aciklama}</p> : null}
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+```
+
+`app/yazilar/[slug]/page.jsx`:
+
+```jsx
+// Tekil yazı sayfası. Yazılar data/yazilar.js'ten okunur (liste sayfası ve site haritasıyla aynı kaynak).
+import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import Sema from '@/components/Sema';
+import uzman from '@/data/uzman.json';
+import { tarihYazi } from '@/lib/psikiyatri-rehberi-site-kiti';
+import { YAZILAR } from '@/data/yazilar';
+
 
 export function generateStaticParams() {
   return Object.keys(YAZILAR).map((slug) => ({ slug }));
@@ -224,12 +270,14 @@ export default function Iletisim() {
 ```js
 // Psikiyatri Rehberi Web Sitesi Kiti · /sitemap.xml
 import uzman from '@/data/uzman.json';
+import { yaziListesi } from '@/data/yazilar';
 
 export const SAYFALAR = [
   { yol: '/', baslik: 'Ana Sayfa', aciklama: uzman.kisi.aciklama },
   { yol: '/hakkimda', baslik: 'Hakkımda', aciklama: 'Eğitim, aldığı eğitimler ve çalışma alanları.' },
   { yol: '/iletisim', baslik: 'İletişim', aciklama: 'Adres, telefon ve görüşme saatleri.' },
-  { yol: '/yazilar/panik-atakta-ne-olur', baslik: 'Panik atak sırasında bedende ne olur', aciklama: '' },
+  { yol: '/yazilar', baslik: 'Yazılar', aciklama: 'Ruh sağlığı üzerine bilgilendirici yazılar.' },
+  ...yaziListesi().map((y) => ({ yol: '/yazilar/' + y.slug, baslik: y.baslik, aciklama: y.aciklama, guncelleme: y.guncelleme || y.yayin })),
   { yol: '/online-gorusme', baslik: 'Online Görüşme', aciklama: '' },
   { yol: '/kvkk-aydinlatma-metni', baslik: 'KVKK Aydınlatma Metni', aciklama: '' },
   { yol: '/cerez-politikasi', baslik: 'Çerez Politikası', aciklama: '' },
@@ -237,7 +285,7 @@ export const SAYFALAR = [
 
 export default function siteHaritasi() {
   const site = uzman.site.url.replace(/\/+$/, '');
-  return SAYFALAR.map((s) => ({ url: site + s.yol, lastModified: uzman.yasal.son_guncelleme }));
+  return SAYFALAR.map((s) => ({ url: site + s.yol, lastModified: s.guncelleme || uzman.yasal.son_guncelleme }));
 }
 ```
 

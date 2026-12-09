@@ -1,21 +1,11 @@
-// Örnek yazı sayfası. Yazıları kendi kaynağınızdan (Markdown, CMS) okuyun; burada tek örnek var.
+// Tekil yazı sayfası. Yazılar data/yazilar.js'ten okunur (liste sayfası ve site haritasıyla aynı kaynak).
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Sema from '@/components/Sema';
 import uzman from '@/data/uzman.json';
 import { tarihYazi } from '@/lib/psikiyatri-rehberi-site-kiti';
+import { YAZILAR } from '@/data/yazilar';
 
-const YAZILAR = {
-  'panik-atakta-ne-olur': {
-    baslik: 'Panik atak sırasında bedende ne olur',
-    aciklama: 'Panik atağın bedensel belirtileri ve ne zaman destek alınması gerektiği.',
-    yayin: '2026-11-20',
-    guncelleme: '2026-12-02',
-    gorsel: '/gorseller/panik.jpg',
-    konular: ['panik-bozukluk'],
-    saglik: true,
-  },
-};
 
 export function generateStaticParams() {
   return Object.keys(YAZILAR).map((slug) => ({ slug }));

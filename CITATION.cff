@@ -5,7 +5,7 @@ type: software
 authors:
   - name: "Psikiyatri Rehberi"
     website: "https://psikiyatrirehberi.com.tr"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-09"
 url: "https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi"
 repository-code: "https://github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti"

@@ -1,6 +1,6 @@
 # Lisans
 
-Psikiyatri Rehberi Web Sitesi Kiti 1.0.0 · Telif: Psikiyatri Rehberi
+Psikiyatri Rehberi Web Sitesi Kiti 1.0.1 · Telif: Psikiyatri Rehberi
 
 Bu kitteki metinler, şablonlar, veri dosyaları ve kod Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0) lisansıyla verilmiştir.
 
