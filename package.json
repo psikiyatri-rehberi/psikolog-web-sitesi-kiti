@@ -1,0 +1,51 @@
+{
+  "name": "psikiyatri-rehberi-site-kiti",
+  "version": "1.0.1",
+  "description": "Türkiye'deki psikolog, psikolojik danışman ve psikiyatrist web siteleri için JSON-LD şema, yasal metin (Tanıtım Yönetmeliği, KVKK) ve llms.txt üreten çekirdek. Schema.org JSON-LD, legal texts and llms.txt for psychologist and psychiatrist websites in Türkiye.",
+  "type": "module",
+  "main": "./cekirdek/psikiyatri-rehberi-site-kiti.js",
+  "exports": {
+    ".": "./cekirdek/psikiyatri-rehberi-site-kiti.js",
+    "./veri/*": "./veri/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cekirdek/psikiyatri-rehberi-site-kiti.js",
+    "veri/",
+    "SKILL.md",
+    "README.en.md",
+    "LISANS.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "psikolog",
+    "psikiyatrist",
+    "psikolojik danisman",
+    "web sitesi",
+    "ruh sagligi",
+    "kvkk",
+    "schema.org",
+    "json-ld",
+    "structured-data",
+    "llms.txt",
+    "psychologist",
+    "psychiatrist",
+    "therapist",
+    "mental-health",
+    "turkey",
+    "nextjs"
+  ],
+  "homepage": "https://psikiyatrirehberi.com.tr/psikolog-web-sitesi-rehberi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti.git"
+  },
+  "bugs": {
+    "url": "https://github.com/psikiyatri-rehberi/psikolog-web-sitesi-kiti/issues"
+  },
+  "license": "CC-BY-4.0",
+  "author": "Psikiyatri Rehberi (https://psikiyatrirehberi.com.tr)"
+}
